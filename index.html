@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Пищевые добавки — Главная</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">E-база</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Главная</a></li>
+        <li><a href="classification.html">Классификация</a></li>
+        <li><a href="methods.html">Методы получения</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header class="page-hero">
+      <div class="hero-label">База данных</div>
+      <h1>Пищевые добавки (E)</h1>
+      <p class="hero-sub">Введите E-номер или название добавки, чтобы узнать её состав, происхождение и возможный вред.</p>
+    </header>
+
+    <div class="search-block">
+      <div class="search-row">
+        <div class="search-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </div>
+        <input id="q" placeholder="E211 / бензоат натрия / sorbic acid..." autocomplete="off" />
+        <button id="btn">Найти</button>
+      </div>
+    </div>
+
+    <div class="chips-section">
+      <span class="chips-label">Популярные:</span>
+      <div class="chips" id="chips"></div>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <section id="card" class="card hidden">
+      <div class="card-header">
+        <h2 id="title"></h2>
+        <div id="meta" class="meta"></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-num">01</div>
+          <div class="block-content">
+            <h3>Характеристики</h3>
+            <p id="ch"></p>
+          </div>
+        </div>
+        <div class="block">
+          <div class="block-num">02</div>
+          <div class="block-content">
+            <h3>Происхождение</h3>
+            <p id="or"></p>
+          </div>
+        </div>
+        <div class="block">
+          <div class="block-num">03</div>
+          <div class="block-content">
+            <h3>Возможный вред</h3>
+            <p id="dn"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-num" id="stat-total">0</div>
+        <div class="stat-label">добавок в базе</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" style="color: var(--c-low)">–</div>
+        <div class="stat-label">низкий риск</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" style="color: var(--c-med)">–</div>
+        <div class="stat-label">средний риск</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" style="color: var(--c-high)">–</div>
+        <div class="stat-label">высокий риск</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Пищевые добавки — учебный справочник</span>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="classification.html">Классификация</a>
+        <a href="methods.html">Методы получения</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="additives.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
